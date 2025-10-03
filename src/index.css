@@ -1,0 +1,75 @@
+@import "tailwindcss";
+/* ===== 🎨 Light Theme for React DatePicker (Visible on Dark App) ===== */
+
+/* Overall container */
+.react-datepicker {
+  background-color: #ffffff !important;
+  color: #222 !important;
+  border: 1px solid #d1d5db !important; /* Light gray for subtle edge on dark bg */
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3) !important; /* Stronger shadow for pop on black */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Header (Month + Year) */
+.react-datepicker__header {
+  background-color: #f8f9fa !important; /* Very light gray for subtle separation */
+  border-bottom: 1px solid #e5e7eb !important;
+  color: #222 !important;
+}
+
+/* Days */
+.react-datepicker__day {
+  color: #222 !important;
+}
+
+/* Selected Day */
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #4f46e5 !important; /* Indigo to match app accents */
+  color: #fff !important;
+  border-radius: 6px;
+}
+
+/* Hover on days */
+.react-datepicker__day:hover {
+  background-color: #e5e7eb !important;
+  color: #000 !important;
+  border-radius: 6px;
+}
+
+/* Today’s Day */
+.react-datepicker__day--today {
+  border: 2px solid #4f46e5 !important; /* Thicker indigo border for visibility */
+  background-color: #eff6ff !important; /* Very light blue for subtle highlight */
+}
+
+/* Time list container */
+.react-datepicker__time-container {
+  background-color: #ffffff !important;
+  border-left: 1px solid #e5e7eb !important;
+}
+
+.react-datepicker__time-list-item {
+  color: #222 !important;
+  background-color: transparent !important;
+}
+
+.react-datepicker__time-list-item:hover {
+  background-color: #e5e7eb !important; /* Light hover for time items */
+}
+
+.react-datepicker__time-list-item--selected {
+  background-color: #4f46e5 !important;
+  color: #fff !important;
+  border-radius: 4px;
+}
+
+/* Arrows (navigation buttons) */
+.react-datepicker__navigation-icon::before {
+  border-color: #374151 !important; /* Darker gray for clear arrows on light bg */
+}
+
+
+  
+  
